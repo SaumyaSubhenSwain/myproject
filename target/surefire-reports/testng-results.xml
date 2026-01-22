@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2024-01-31T11:13:17 IST" name="Suite" finished-at="2024-01-31T11:13:26 IST" duration-ms="9103">
+    <groups>
+    </groups>
+    <test started-at="2024-01-31T11:13:17 IST" name="Test" finished-at="2024-01-31T11:13:26 IST" duration-ms="9103">
+      <class name="com.sdet.TC_Login">
+        <test-method signature="login_Test()[pri:0, instance:com.sdet.TC_Login@49dc7102]" started-at="2024-01-31T11:13:17 IST" name="login_Test" finished-at="2024-01-31T11:13:26 IST" duration-ms="9066" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login_Test -->
+      </class> <!-- com.sdet.TC_Login -->
+      <class name="com.sdet.AppTest">
+        <test-method signature="login1()[pri:0, instance:com.sdet.AppTest@7671cb68]" started-at="2024-01-31T11:13:17 IST" name="login1" finished-at="2024-01-31T11:13:17 IST" duration-ms="10" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login1 -->
+        <test-method signature="login2()[pri:0, instance:com.sdet.AppTest@7671cb68]" started-at="2024-01-31T11:13:17 IST" name="login2" finished-at="2024-01-31T11:13:17 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login2 -->
+      </class> <!-- com.sdet.AppTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
